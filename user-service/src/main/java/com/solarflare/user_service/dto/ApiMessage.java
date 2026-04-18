@@ -1,0 +1,9 @@
+package com.solarflare.user_service.dto;
+
+public enum ApiMessage {
+    USER_CREATED_SUCCESSFULLY,
+    USER_DELETED_SUCCESSFULLY,
+    USER_FETCHED_SUCCESSFULLY,
+    USER_UPDATED_SUCCESSFULLY,
+    ALL_USERS_FETCHED_SUCCESSFULLY
+}
