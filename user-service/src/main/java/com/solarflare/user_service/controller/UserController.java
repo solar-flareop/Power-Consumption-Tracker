@@ -3,7 +3,6 @@ package com.solarflare.user_service.controller;
 import com.solarflare.user_service.dto.ApiMessage;
 import com.solarflare.user_service.dto.UserDto;
 import com.solarflare.user_service.dto.ApiResponse;
-import com.solarflare.user_service.entity.User;
 import com.solarflare.user_service.service.UserService;
 import org.springframework.data.domain.Page;
 import org.springframework.http.HttpStatus;
